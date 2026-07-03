@@ -83,7 +83,7 @@ The extracted data is saved as **products.csv**.
 ### Terminal Output
 
 ![Terminal Output](screenshots/terminal_output1.png)
-![Terminal Output](screenshots/terminal_output1.png)
+![Terminal Output](screenshots/terminal_output2.png)
 
 
 ## 📚 Concepts Covered
